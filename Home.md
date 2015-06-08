@@ -5,10 +5,13 @@ Current status of the **ppc64-port** branch (commit 9a9925f8ecc82d27fb4cf2e9c676
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
 * Lua software that is working already:
-   * [luarocks] (https://github.com/keplerproject/luarocks/wiki)
-   * [ansicolors] (https://github.com/kikito/ansicolors.lua)
-   * [lua-term] (https://github.com/hoelzro/lua-term)
+   * [luarocks] (https://github.com/keplerproject/luarocks/wiki) - Allows you to install Lua modules as packages called "rocks", which contain version and dependency information. Much like npm or pip.
+   * [torch7] (http://torch.ch/) - Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.
+   * [ansicolors] (https://github.com/kikito/ansicolors.lua) - Simple function for printing to the console in color.
+   * [lua-term] (https://github.com/hoelzro/lua-term) - Terminal operations and manipulations.
 
 * Lua software that is still not working:
-   * [turbolua] (http://www.turbolua.org/)
-   * [penlight] (https://github.com/stevedonovan/Penlight)
+   * [turbolua] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
+   * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
+
+*Description from: https://github.com/LewisJEllis/awesome-lua*
