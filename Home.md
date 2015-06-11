@@ -1,6 +1,6 @@
 Welcome to the LuaJIT-PPC64 wiki!
 
-Current status of the **ppc64-port** branch (commit 9a9925f8ecc82d27fb4cf2e9c676a9577cd7097a):
+Current status of the **ppc64-port** branch (commit 9bf81f495814b018e30380560ec2d96f861075a4):
 
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
@@ -10,9 +10,10 @@ Current status of the **ppc64-port** branch (commit 9a9925f8ecc82d27fb4cf2e9c676
    * [ansicolors] (https://github.com/kikito/ansicolors.lua) - Simple function for printing to the console in color.
    * [lua-term] (https://github.com/hoelzro/lua-term) - Terminal operations and manipulations.
    * [turbolua] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
-      * Port pull request: https://github.com/kernelsauce/turbo/pull/191
+      * pull request merged: https://github.com/kernelsauce/turbo/pull/191
 
 * Lua software that is still not working:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
+      * **examples/test-lexer** is failing. The other examples are Ok.
 
 *Description from: https://github.com/LewisJEllis/awesome-lua*
