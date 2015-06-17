@@ -1,6 +1,6 @@
 Welcome to the LuaJIT-PPC64 wiki!
 
-If you are looking for debian releases, check on each release Tag for the .deb files.
+If you are looking for debian releases, check on a release Tag for the .deb files.
 
 Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f02079a4610a0):
 
