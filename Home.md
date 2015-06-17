@@ -1,6 +1,8 @@
 Welcome to the LuaJIT-PPC64 wiki!
 
-Current status of the **ppc64-port** branch (commit d22a0976c0ea45ef37e9c01711a302d0caf48f0f):
+If you are looking for debian releases, check on each release Tag for the .deb files.
+
+Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f02079a4610a0):
 
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
