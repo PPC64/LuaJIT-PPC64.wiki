@@ -11,7 +11,7 @@ Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f
    * [torch7] (http://torch.ch/) - Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.
    * [ansicolors] (https://github.com/kikito/ansicolors.lua) - Simple function for printing to the console in color.
    * [lua-term] (https://github.com/hoelzro/lua-term) - Terminal operations and manipulations.
-   * [turbolua] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
+   * [turbo] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
       * pull request merged: https://github.com/kernelsauce/turbo/pull/191
 
 * Lua software that is still not working:
