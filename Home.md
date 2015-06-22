@@ -13,9 +13,10 @@ Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f
    * [lua-term] (https://github.com/hoelzro/lua-term) - Terminal operations and manipulations.
    * [turbo] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
       * pull request merged: https://github.com/kernelsauce/turbo/pull/191
+   * [vida] (https://github.com/nwhitehead/vida) - Mix C code into your LuaJIT code seamlessly.
 
 * Lua software that is still not working:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
       * **examples/test-lexer** is failing. The other examples are Ok.
 
-*Description from: https://github.com/LewisJEllis/awesome-lua*
+*Description from: https://github.com/LewisJEllis/awesome-lua and https://lua-toolbox.com/*
