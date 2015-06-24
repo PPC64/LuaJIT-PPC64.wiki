@@ -6,7 +6,7 @@ Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f
 
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
-* Lua software that is working already:
+* Lua software that has been tested on ppc64:
    * [luarocks] (https://github.com/keplerproject/luarocks/wiki) - Allows you to install Lua modules as packages called "rocks", which contain version and dependency information. Much like npm or pip.
    * [torch7] (http://torch.ch/) - Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.
    * [ansicolors] (https://github.com/kikito/ansicolors.lua) - Simple function for printing to the console in color.
@@ -17,7 +17,7 @@ Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f
    * [luafun] (https://github.com/rtsisyk/luafun) - A high-performance functional programming library for LuaJIT.
    * [luasec] (https://github.com/brunoos/luasec) -  A binding for OpenSSL library to provide TLS/SSL communication over LuaSocket.
 
-* Lua software that is still not working:
+* Lua software that has some issue on ppc64:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
       * **examples/test-lexer** is failing. The other examples are Ok.
 
