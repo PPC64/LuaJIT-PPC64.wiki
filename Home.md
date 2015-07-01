@@ -21,6 +21,6 @@ Current status of the **ppc64-port** branch (commit 6c3bcad652a169488b539be81f6f
 
 * Lua software that has some issue on ppc64:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
-      * **examples/test-lexer** is failing. The other examples are Ok.
+      * **tests/test-lexer.lua** and **tests/test-date.lua** is failing. The other examples are Ok.
 
 *Description from: https://github.com/LewisJEllis/awesome-lua and https://lua-toolbox.com/*
