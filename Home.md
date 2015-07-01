@@ -12,10 +12,12 @@ Current status of the **ppc64-port** branch (commit 08ec6ed5dc7e0aac23488935538f
    * [ansicolors] (https://github.com/kikito/ansicolors.lua) - Simple function for printing to the console in color.
    * [lua-term] (https://github.com/hoelzro/lua-term) - Terminal operations and manipulations.
    * [turbo] (http://www.turbolua.org/) - Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
-      * pull request merged: https://github.com/kernelsauce/turbo/pull/191
+      * Porting was needed, [pull request is merged] (https://github.com/kernelsauce/turbo/pull/191)
    * [vida] (https://github.com/nwhitehead/vida) - Mix C code into your LuaJIT code seamlessly.
    * [luafun] (https://github.com/rtsisyk/luafun) - A high-performance functional programming library for LuaJIT.
    * [luasec] (https://github.com/brunoos/luasec) -  A binding for OpenSSL library to provide TLS/SSL communication over LuaSocket.
+   * [ljsyscall] (http://myriabit.com/ljsyscall/) - Unix system calls for LuaJIT.
+      * Porting was needed, [pull request is merged] (https://github.com/justincormack/ljsyscall/pull/183)
 
 * Lua software that has some issue on ppc64:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
