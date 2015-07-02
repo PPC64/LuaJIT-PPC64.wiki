@@ -19,6 +19,7 @@ Current status of the **ppc64-port** branch (commit 6c3bcad652a169488b539be81f6f
    * [ljsyscall] (http://myriabit.com/ljsyscall/) - Unix system calls for LuaJIT.
       * Porting was needed, [pull request is merged] (https://github.com/justincormack/ljsyscall/pull/183)
    * [sha1] (https://github.com/kikito/sha1.lua) - SHA-1 secure hash computation, and HMAC-SHA1 signature computation in Lua (5.1).
+   * [LuaCrypto] (https://github.com/mkottman/luacrypto) - Lua bindings to OpenSSL.
 
 * Lua software that has some issue on ppc64:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
