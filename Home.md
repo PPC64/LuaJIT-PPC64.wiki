@@ -2,7 +2,7 @@ Welcome to the LuaJIT-PPC64 wiki!
 
 If you are looking for debian releases, check on a release Tag for the .deb files.
 
-Current status of the **ppc64-port** branch (commit 6c3bcad652a169488b539be81f6fbf163e9f3067):
+Current status of the **ppc64-port** branch (commit d59297a021345d07a5d6359c00adb9ad987b3237):
 
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
@@ -20,9 +20,6 @@ Current status of the **ppc64-port** branch (commit 6c3bcad652a169488b539be81f6f
       * Porting was needed, [pull request is merged] (https://github.com/justincormack/ljsyscall/pull/183)
    * [sha1] (https://github.com/kikito/sha1.lua) - SHA-1 secure hash computation, and HMAC-SHA1 signature computation in Lua (5.1).
    * [luacrypto] (https://github.com/mkottman/luacrypto) - Lua bindings to OpenSSL.
-
-* Lua software that has some issue on ppc64:
    * [penlight] (https://github.com/stevedonovan/Penlight) - Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
-      * **tests/test-lexer.lua** and **tests/test-date.lua** is failing. The other tests are OK.
 
 *Description from: https://github.com/LewisJEllis/awesome-lua and https://lua-toolbox.com/*
